@@ -1,0 +1,351 @@
+[
+  {
+    "id": "iit-bombay",
+    "name": "Indian Institute of Technology Bombay",
+    "shortName": "IIT Bombay",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "type": "Government",
+    "establishedYear": 1958,
+    "rating": 4.6,
+    "reviewCount": 1842,
+    "fees": { "min": 220000, "max": 250000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Engineering", "Top Ranked", "NIRF Top 5"],
+    "overview": "IIT Bombay is one of India's premier engineering and technology institutions, known for its rigorous academics, strong research output, and elite placement record. The campus spans 550 acres in Powai, Mumbai, and houses 16 departments across engineering, sciences, and humanities.",
+    "courses": [
+      { "name": "B.Tech Computer Science", "duration": "4 years", "fees": 220000, "seats": 120 },
+      { "name": "B.Tech Mechanical Engineering", "duration": "4 years", "fees": 220000, "seats": 110 },
+      { "name": "B.Tech Electrical Engineering", "duration": "4 years", "fees": 220000, "seats": 100 },
+      { "name": "M.Tech Computer Science", "duration": "2 years", "fees": 100000, "seats": 60 },
+      { "name": "MBA", "duration": "2 years", "fees": 1000000, "seats": 130 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 2150000,
+      "medianPackage": 1850000,
+      "highestPackage": 12000000,
+      "placementRate": 92,
+      "topRecruiters": ["Google", "Microsoft", "Goldman Sachs", "Amazon", "JP Morgan"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Aditya R.", "rating": 5, "course": "B.Tech CSE", "year": 2024, "text": "Best decision of my life. Faculty is world class and the peer group pushes you to excel." },
+      { "id": "r2", "author": "Sneha P.", "rating": 4, "course": "M.Tech CSE", "year": 2023, "text": "Excellent research exposure but hostel infrastructure could be better maintained." },
+      { "id": "r3", "author": "Karan M.", "rating": 5, "course": "MBA", "year": 2024, "text": "Placement support is outstanding. The alumni network opens a lot of doors." }
+    ]
+  },
+  {
+    "id": "iit-delhi",
+    "name": "Indian Institute of Technology Delhi",
+    "shortName": "IIT Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "establishedYear": 1961,
+    "rating": 4.5,
+    "reviewCount": 1654,
+    "fees": { "min": 218000, "max": 245000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Engineering", "Top Ranked", "NIRF Top 5"],
+    "overview": "IIT Delhi is a leading institute of technology located in the heart of the capital, recognized for its strong industry connections, entrepreneurship ecosystem, and consistently high research output across engineering disciplines.",
+    "courses": [
+      { "name": "B.Tech Computer Science", "duration": "4 years", "fees": 218000, "seats": 115 },
+      { "name": "B.Tech Civil Engineering", "duration": "4 years", "fees": 218000, "seats": 90 },
+      { "name": "B.Tech Chemical Engineering", "duration": "4 years", "fees": 218000, "seats": 85 },
+      { "name": "M.Tech Artificial Intelligence", "duration": "2 years", "fees": 105000, "seats": 50 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 2080000,
+      "medianPackage": 1780000,
+      "highestPackage": 11000000,
+      "placementRate": 90,
+      "topRecruiters": ["Amazon", "Microsoft", "Meta", "Apple", "McKinsey"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Ritika S.", "rating": 5, "course": "B.Tech CSE", "year": 2024, "text": "Location in Delhi means great internship access throughout the year." },
+      { "id": "r2", "author": "Vivek T.", "rating": 4, "course": "B.Tech Civil", "year": 2023, "text": "Strong fundamentals taught here. Wish there were more electives outside core branch." }
+    ]
+  },
+  {
+    "id": "bits-pilani",
+    "name": "Birla Institute of Technology and Science, Pilani",
+    "shortName": "BITS Pilani",
+    "city": "Pilani",
+    "state": "Rajasthan",
+    "type": "Private",
+    "establishedYear": 1964,
+    "rating": 4.4,
+    "reviewCount": 2103,
+    "fees": { "min": 480000, "max": 520000, "currency": "INR", "period": "total" },
+    "logo": "🎓",
+    "tags": ["Engineering", "Private", "No Reservation"],
+    "overview": "BITS Pilani is a deemed private university known for its flexible curriculum, no-reservation merit-based admission via BITSAT, and a unique practice school program that embeds students in real industry settings before graduation.",
+    "courses": [
+      { "name": "B.E. Computer Science", "duration": "4 years", "fees": 480000, "seats": 200 },
+      { "name": "B.E. Electronics and Communication", "duration": "4 years", "fees": 480000, "seats": 150 },
+      { "name": "B.Pharm", "duration": "4 years", "fees": 450000, "seats": 100 },
+      { "name": "M.Sc Economics", "duration": "4 years", "fees": 420000, "seats": 60 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 1950000,
+      "medianPackage": 1600000,
+      "highestPackage": 9500000,
+      "placementRate": 95,
+      "topRecruiters": ["Texas Instruments", "ZS Associates", "Amazon", "Deloitte", "Adobe"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Mehul J.", "rating": 5, "course": "B.E. CSE", "year": 2024, "text": "Practice school exposure is unmatched — graduated with a year of real work experience." },
+      { "id": "r2", "author": "Anya K.", "rating": 4, "course": "B.Pharm", "year": 2023, "text": "Great flexibility in course selection but fees are on the higher side." }
+    ]
+  },
+  {
+    "id": "vit-vellore",
+    "name": "Vellore Institute of Technology",
+    "shortName": "VIT Vellore",
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "type": "Private",
+    "establishedYear": 1984,
+    "rating": 4.1,
+    "reviewCount": 3245,
+    "fees": { "min": 198000, "max": 220000, "currency": "INR", "period": "total" },
+    "logo": "🎓",
+    "tags": ["Engineering", "Private", "Large Campus"],
+    "overview": "VIT Vellore is one of India's largest private universities, offering a fully flexible credit-based curriculum (FCS) and admitting students through its own entrance exam VITEEE. Known for a large, diverse student body and modern infrastructure.",
+    "courses": [
+      { "name": "B.Tech Computer Science", "duration": "4 years", "fees": 198000, "seats": 600 },
+      { "name": "B.Tech Information Technology", "duration": "4 years", "fees": 198000, "seats": 300 },
+      { "name": "B.Tech Biotechnology", "duration": "4 years", "fees": 180000, "seats": 120 },
+      { "name": "MBA", "duration": "2 years", "fees": 350000, "seats": 180 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 850000,
+      "medianPackage": 650000,
+      "highestPackage": 4400000,
+      "placementRate": 85,
+      "topRecruiters": ["TCS", "Infosys", "Cognizant", "Wipro", "Accenture"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Pooja N.", "rating": 4, "course": "B.Tech CSE", "year": 2024, "text": "Huge campus with good labs. Placements vary a lot by branch though." },
+      { "id": "r2", "author": "Rahul D.", "rating": 3, "course": "B.Tech IT", "year": 2023, "text": "Decent academics, but class sizes are large and faculty attention is limited." }
+    ]
+  },
+  {
+    "id": "nit-trichy",
+    "name": "National Institute of Technology, Tiruchirappalli",
+    "shortName": "NIT Trichy",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "type": "Government",
+    "establishedYear": 1964,
+    "rating": 4.3,
+    "reviewCount": 1287,
+    "fees": { "min": 165000, "max": 180000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Engineering", "NIT", "Top NIT"],
+    "overview": "NIT Trichy is consistently ranked the top NIT in India, admitting students via JEE Main, with a strong reputation in core engineering branches and a healthy mix of public sector and private placements.",
+    "courses": [
+      { "name": "B.Tech Computer Science", "duration": "4 years", "fees": 165000, "seats": 130 },
+      { "name": "B.Tech Mechanical Engineering", "duration": "4 years", "fees": 165000, "seats": 120 },
+      { "name": "B.Tech Production Engineering", "duration": "4 years", "fees": 165000, "seats": 60 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 1450000,
+      "medianPackage": 1100000,
+      "highestPackage": 6800000,
+      "placementRate": 88,
+      "topRecruiters": ["L&T", "Bosch", "Qualcomm", "TCS Digital", "Samsung"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Divya R.", "rating": 5, "course": "B.Tech CSE", "year": 2024, "text": "Top NIT for a reason — strong core engineering culture and great peer learning." }
+    ]
+  },
+  {
+    "id": "manipal-mit",
+    "name": "Manipal Institute of Technology",
+    "shortName": "MIT Manipal",
+    "city": "Manipal",
+    "state": "Karnataka",
+    "type": "Private",
+    "establishedYear": 1957,
+    "rating": 4.0,
+    "reviewCount": 2876,
+    "fees": { "min": 450000, "max": 480000, "currency": "INR", "period": "total" },
+    "logo": "🎓",
+    "tags": ["Engineering", "Private", "International Exposure"],
+    "overview": "MIT Manipal is part of the larger Manipal Academy of Higher Education, known for a vibrant campus life, strong international exchange programs, and a wide breadth of engineering specializations.",
+    "courses": [
+      { "name": "B.Tech Computer Science", "duration": "4 years", "fees": 450000, "seats": 300 },
+      { "name": "B.Tech Aeronautical Engineering", "duration": "4 years", "fees": 460000, "seats": 60 },
+      { "name": "B.Tech Mechatronics", "duration": "4 years", "fees": 440000, "seats": 80 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 980000,
+      "medianPackage": 720000,
+      "highestPackage": 5200000,
+      "placementRate": 82,
+      "topRecruiters": ["Bosch", "Siemens", "Cognizant", "Goldman Sachs", "EY"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Tanya V.", "rating": 4, "course": "B.Tech CSE", "year": 2024, "text": "Campus life is amazing and there are tons of clubs. Academics are solid but not cutting edge." }
+    ]
+  },
+  {
+    "id": "du-srcc",
+    "name": "Shri Ram College of Commerce",
+    "shortName": "SRCC Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "establishedYear": 1926,
+    "rating": 4.5,
+    "reviewCount": 987,
+    "fees": { "min": 35000, "max": 45000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Commerce", "Top Ranked", "Delhi University"],
+    "overview": "SRCC is widely regarded as India's premier commerce and economics college under Delhi University, known for producing leaders in finance, consulting, and policy, with an extremely competitive admission cutoff.",
+    "courses": [
+      { "name": "B.Com (Hons)", "duration": "3 years", "fees": 35000, "seats": 280 },
+      { "name": "B.A. Economics (Hons)", "duration": "3 years", "fees": 35000, "seats": 180 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 1200000,
+      "medianPackage": 950000,
+      "highestPackage": 5000000,
+      "placementRate": 78,
+      "topRecruiters": ["Deloitte", "EY", "KPMG", "Goldman Sachs", "ITC"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Ishaan B.", "rating": 5, "course": "B.Com Hons", "year": 2024, "text": "Incredible alumni network in finance. The competition pushes you to be your best." }
+    ]
+  },
+  {
+    "id": "jadavpur-university",
+    "name": "Jadavpur University",
+    "shortName": "Jadavpur University",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "type": "Government",
+    "establishedYear": 1955,
+    "rating": 4.2,
+    "reviewCount": 1456,
+    "fees": { "min": 25000, "max": 40000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Engineering", "Government", "Low Fees"],
+    "overview": "Jadavpur University is a state public university with one of the oldest and most respected engineering faculties in eastern India, offering exceptional value with very low fees relative to placement outcomes.",
+    "courses": [
+      { "name": "B.E. Computer Science", "duration": "4 years", "fees": 25000, "seats": 90 },
+      { "name": "B.E. Electronics and Telecommunication", "duration": "4 years", "fees": 25000, "seats": 80 },
+      { "name": "B.E. Power Engineering", "duration": "4 years", "fees": 25000, "seats": 60 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 1100000,
+      "medianPackage": 850000,
+      "highestPackage": 4800000,
+      "placementRate": 80,
+      "topRecruiters": ["TCS", "Wipro", "ITC", "Tata Steel", "Microsoft"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Subhro D.", "rating": 4, "course": "B.E. CSE", "year": 2023, "text": "Unbeatable value for money. Infrastructure shows its age but faculty knowledge is deep." }
+    ]
+  },
+  {
+    "id": "nift-delhi",
+    "name": "National Institute of Fashion Technology, Delhi",
+    "shortName": "NIFT Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "type": "Government",
+    "establishedYear": 1986,
+    "rating": 4.0,
+    "reviewCount": 654,
+    "fees": { "min": 280000, "max": 320000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["Design", "Fashion", "Government"],
+    "overview": "NIFT Delhi is India's leading institute for fashion and design education, blending creative pedagogy with industry-aligned practical training across apparel design, textile design, and fashion management.",
+    "courses": [
+      { "name": "B.Des Fashion Design", "duration": "4 years", "fees": 280000, "seats": 100 },
+      { "name": "B.Des Textile Design", "duration": "4 years", "fees": 280000, "seats": 60 },
+      { "name": "M.F.M Fashion Management", "duration": "2 years", "fees": 300000, "seats": 40 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 750000,
+      "medianPackage": 600000,
+      "highestPackage": 2800000,
+      "placementRate": 75,
+      "topRecruiters": ["Aditya Birla Fashion", "Zara", "H&M", "Myntra", "Reliance Trends"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Naina F.", "rating": 4, "course": "B.Des Fashion", "year": 2024, "text": "Creative environment is unmatched but the workload during portfolio season is intense." }
+    ]
+  },
+  {
+    "id": "christ-university",
+    "name": "Christ University",
+    "shortName": "Christ University",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "type": "Private",
+    "establishedYear": 1969,
+    "rating": 4.1,
+    "reviewCount": 1923,
+    "fees": { "min": 180000, "max": 220000, "currency": "INR", "period": "total" },
+    "logo": "🎓",
+    "tags": ["Liberal Arts", "Private", "Multi-disciplinary"],
+    "overview": "Christ University is a deemed-to-be university in Bangalore offering a broad multi-disciplinary curriculum spanning commerce, law, sciences, and humanities, with a strong focus on holistic student development.",
+    "courses": [
+      { "name": "BBA", "duration": "3 years", "fees": 180000, "seats": 240 },
+      { "name": "B.Com (Hons)", "duration": "3 years", "fees": 175000, "seats": 200 },
+      { "name": "BA LLB", "duration": "5 years", "fees": 220000, "seats": 120 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 620000,
+      "medianPackage": 480000,
+      "highestPackage": 2400000,
+      "placementRate": 81,
+      "topRecruiters": ["Deloitte", "ICICI Bank", "HDFC Bank", "Byju's", "Amazon"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Meera S.", "rating": 4, "course": "BBA", "year": 2024, "text": "Great campus culture and discipline. Placement cell is very proactive." }
+    ]
+  },
+  {
+    "id": "iim-ahmedabad",
+    "name": "Indian Institute of Management Ahmedabad",
+    "shortName": "IIM Ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "type": "Government",
+    "establishedYear": 1961,
+    "rating": 4.8,
+    "reviewCount": 743,
+    "fees": { "min": 2500000, "max": 2500000, "currency": "INR", "period": "total" },
+    "logo": "🏛️",
+    "tags": ["MBA", "Top Ranked", "NIRF #1 Management"],
+    "overview": "IIM Ahmedabad is India's top-ranked business school, renowned globally for its case-method pedagogy, rigorous selection process, and a placement record that consistently produces some of the highest packages in the country.",
+    "courses": [
+      { "name": "MBA (PGP)", "duration": "2 years", "fees": 2500000, "seats": 395 },
+      { "name": "PGPX (Executive MBA)", "duration": "1 year", "fees": 3500000, "seats": 85 }
+    ],
+    "placements": {
+      "year": 2025,
+      "averagePackage": 3450000,
+      "medianPackage": 3200000,
+      "highestPackage": 11500000,
+      "placementRate": 100,
+      "topRecruiters": ["McKinsey", "BCG", "Bain", "Goldman Sachs", "Amazon"]
+    },
+    "reviews": [
+      { "id": "r1", "author": "Arjun H.", "rating": 5, "course": "MBA PGP", "year": 2024, "text": "Case method teaching is brutal but transformative. Peer quality is the real value here." }
+    ]
+  }
+]
